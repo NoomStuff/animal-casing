@@ -3,26 +3,20 @@ This Python script takes that idea way too far, generating **millions of new cas
 
 [Read how this came to be](https://blog.noomstuff.com/posts/animal-casing/)
 
----
-
 ## Features
 
-* Attempts to **split other casing methods**
-* Applies a random **base style**:
-* Runs **2–5 random word-level mutations**, like:
-* Applies **0–2 final tweaks**:
-* Randomly **replaces spaces** other spacing characters.
-* Names the new casing by picking from a list of **200+ animals**.
-* Can **show what steps it took** to make the casing.
-
----
+- Attempts to **split other casing methods**
+- Applies a random **base style**:
+- Runs **2–5 random word-level mutations**, like:
+- Applies **0–2 final tweaks**:
+- Randomly **replaces spaces** other spacing characters.
+- Names the new casing by picking from a list of **200+ animals**.
+- Can **show what steps it took** to make the casing.
 
 ## Installation
 
-Download and run the script lol
+Download and run the script lol.
 You only need Python, no other dependencies required.
-
----
 
 ## Usage
 
@@ -50,8 +44,6 @@ Word operations: Flip middle, Flip first, Flip last, Flip alternate word
 Final operation: Suffix underscore, Flip last
 Space operation: Emdash
 ```
-
----
 
 ## Big Numbers
 
